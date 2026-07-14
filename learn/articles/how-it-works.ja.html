@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>写真から星座がわかる仕組み</title>
+<style>
+  :root { color-scheme: dark; }
+  body {
+    font-family: -apple-system, "Hiragino Sans", "PingFang SC", sans-serif;
+    margin: 0; padding: 20px 20px 60px;
+    background: linear-gradient(180deg, #050514 0%, #0f0f29 100%);
+    background-attachment: fixed;
+    color: rgba(255,255,255,0.85);
+    line-height: 1.75;
+    -webkit-text-size-adjust: 100%;
+  }
+  h1 {
+    font-size: 1.45em; font-weight: 700; color: #fff;
+    line-height: 1.4; margin: 8px 0 20px;
+  }
+  p { font-size: 1.0em; margin: 0 0 18px; }
+  .tip {
+    display: flex; gap: 10px; align-items: flex-start;
+    background: rgba(0, 200, 255, 0.12);
+    border: 1px solid rgba(0, 200, 255, 0.35);
+    border-radius: 12px; padding: 14px;
+    font-size: 0.94em; color: rgba(255,255,255,0.9);
+    margin-top: 6px;
+  }
+  .tip .bulb { flex: none; }
+  .tip .label { font-weight: 600; color: #7fdfff; display: block; margin-bottom: 2px; }
+</style>
+</head>
+<body>
+<h1>写真から星座がわかる仕組み</h1>
+<p>StarWeaver が写真から星座を見つける方法は、実は天文台や人工衛星でも使われている「プレートソルビング」という技術です。GPS も方角センサーも使わず、写真そのものから空のどこを写したかを割り出します。</p>
+<p>手順はこうです。①写真の中の星の位置を検出する ②4 つの星の並び方（相対的な距離の比）を「指紋」のような数値に変換する ③あらかじめ用意した全天の星カタログ（約 9,000 star ・1,200 万パターン）と照合し、一致する空の場所を探す ④見つかった位置をもとに、88 星座の線と星の名前を写真にぴったり重ねる。</p>
+<p>星の並びは空の場所ごとに固有なので、写真が斜めでも、ズームしていても、一部が雲や木で隠れていても識別できます。すべての計算はスマホの中だけで行われ、写真が外部に送信されることはありません。</p>
+<div class="tip"><span class="bulb">💡</span><span><span class="label">観察のコツ</span>識別に失敗するときは、ピントの合った星が 10 個以上写っているかがカギ。iPhone 標準カメラのナイトモードで撮ると成功しやすくなります。</span></div>
+</body>
+</html>

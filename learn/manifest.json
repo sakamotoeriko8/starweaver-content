@@ -1,0 +1,236 @@
+{
+  "version": 1,
+  "articles": [
+    {
+      "id": "seasonal-constellations",
+      "order": 1,
+      "icon": "calendar",
+      "accent": "blue",
+      "title": {
+        "ja": "星座はなぜ季節で変わる？",
+        "en": "Why Do Constellations Change with the Seasons?",
+        "zh-Hans": "星座为什么会随季节变化？"
+      },
+      "summary": {
+        "ja": "地球の公転が「夜に見える方向」を変えていく仕組み",
+        "en": "How Earth's orbit slowly changes the direction we face at night",
+        "zh-Hans": "地球公转如何悄悄改变“夜晚看到的方向”"
+      },
+      "content": {
+        "ja": "articles/seasonal-constellations.ja.html",
+        "en": "articles/seasonal-constellations.en.html",
+        "zh-Hans": "articles/seasonal-constellations.zh-Hans.html"
+      }
+    },
+    {
+      "id": "moon-phases",
+      "order": 2,
+      "icon": "moon.fill",
+      "accent": "yellow",
+      "title": {
+        "ja": "月の満ち欠けの読み方",
+        "en": "Reading the Phases of the Moon",
+        "zh-Hans": "看懂月相变化"
+      },
+      "summary": {
+        "ja": "新月から満月まで約 15 日。形で「見える時間帯」もわかる",
+        "en": "About 15 days from new moon to full — its shape also tells you when it's up",
+        "zh-Hans": "从新月到满月约 15 天，月亮的形状还能告诉你它何时出现"
+      },
+      "content": {
+        "ja": "articles/moon-phases.ja.html",
+        "en": "articles/moon-phases.en.html",
+        "zh-Hans": "articles/moon-phases.zh-Hans.html"
+      }
+    },
+    {
+      "id": "planets-vs-stars",
+      "order": 3,
+      "icon": "circle.hexagongrid.fill",
+      "accent": "orange",
+      "title": {
+        "ja": "惑星と恒星の見分け方",
+        "en": "How to Tell Planets from Stars",
+        "zh-Hans": "如何区分行星和恒星"
+      },
+      "summary": {
+        "ja": "またたかない・ひときわ明るい・星座の形に属さない",
+        "en": "No twinkle, extra bright, not part of the constellation shapes",
+        "zh-Hans": "不闪烁、格外明亮、不属于星座图形"
+      },
+      "content": {
+        "ja": "articles/planets-vs-stars.ja.html",
+        "en": "articles/planets-vs-stars.en.html",
+        "zh-Hans": "articles/planets-vs-stars.zh-Hans.html"
+      }
+    },
+    {
+      "id": "find-polaris",
+      "order": 4,
+      "icon": "location.north.fill",
+      "accent": "cyan",
+      "title": {
+        "ja": "北極星の見つけ方",
+        "en": "Finding the North Star",
+        "zh-Hans": "如何找到北极星"
+      },
+      "summary": {
+        "ja": "北斗七星かカシオペヤ座からたどる、一晩中動かない星",
+        "en": "From the Big Dipper or Cassiopeia to the star that never moves",
+        "zh-Hans": "从北斗七星或仙后座找起，整夜不动的星"
+      },
+      "content": {
+        "ja": "articles/find-polaris.ja.html",
+        "en": "articles/find-polaris.en.html",
+        "zh-Hans": "articles/find-polaris.zh-Hans.html"
+      }
+    },
+    {
+      "id": "summer-triangle",
+      "order": 5,
+      "icon": "triangle.fill",
+      "accent": "green",
+      "title": {
+        "ja": "夏の大三角",
+        "en": "The Summer Triangle",
+        "zh-Hans": "夏季大三角"
+      },
+      "summary": {
+        "ja": "ベガ・アルタイル・デネブ。七夕の織姫と彦星も",
+        "en": "Vega, Altair, and Deneb — stars of the Tanabata legend",
+        "zh-Hans": "织女星、牛郎星与天津四，还有七夕的传说"
+      },
+      "content": {
+        "ja": "articles/summer-triangle.ja.html",
+        "en": "articles/summer-triangle.en.html",
+        "zh-Hans": "articles/summer-triangle.zh-Hans.html"
+      }
+    },
+    {
+      "id": "winter-triangle",
+      "order": 6,
+      "icon": "sparkles",
+      "accent": "indigo",
+      "title": {
+        "ja": "冬の大三角とオリオン座",
+        "en": "The Winter Triangle and Orion",
+        "zh-Hans": "冬季大三角与猎户座"
+      },
+      "summary": {
+        "ja": "全天一の1等星密集地帯。オリオンの三ツ星が道しるべ",
+        "en": "The sky's brightest star gathering — Orion's Belt shows the way",
+        "zh-Hans": "全天 1 等星最密集的区域，猎户座三星是路标"
+      },
+      "content": {
+        "ja": "articles/winter-triangle.ja.html",
+        "en": "articles/winter-triangle.en.html",
+        "zh-Hans": "articles/winter-triangle.zh-Hans.html"
+      }
+    },
+    {
+      "id": "spring-curve",
+      "order": 7,
+      "icon": "point.topleft.down.curvedto.point.bottomright.up",
+      "accent": "mint",
+      "title": {
+        "ja": "春の大曲線",
+        "en": "The Spring Curve",
+        "zh-Hans": "春季大曲线"
+      },
+      "summary": {
+        "ja": "北斗七星の柄からアークトゥルス、スピカへ流れる大カーブ",
+        "en": "Follow the arc of the Big Dipper's handle to Arcturus, then on to Spica",
+        "zh-Hans": "沿北斗七星的斗柄弧线，划向大角星与角宿一"
+      },
+      "content": {
+        "ja": "articles/spring-curve.ja.html",
+        "en": "articles/spring-curve.en.html",
+        "zh-Hans": "articles/spring-curve.zh-Hans.html"
+      }
+    },
+    {
+      "id": "autumn-square",
+      "order": 8,
+      "icon": "square.dashed",
+      "accent": "purple",
+      "title": {
+        "ja": "秋の四辺形",
+        "en": "The Great Square of Pegasus",
+        "zh-Hans": "秋季四边形"
+      },
+      "summary": {
+        "ja": "ペガスス座の胴体。秋の星座さがしの基準になる大四角",
+        "en": "Pegasus's body — the anchor for finding autumn's constellations",
+        "zh-Hans": "飞马座的躯干，寻找秋季星座的基准大方框"
+      },
+      "content": {
+        "ja": "articles/autumn-square.ja.html",
+        "en": "articles/autumn-square.en.html",
+        "zh-Hans": "articles/autumn-square.zh-Hans.html"
+      }
+    },
+    {
+      "id": "light-pollution",
+      "order": 9,
+      "icon": "lightbulb.max.fill",
+      "accent": "red",
+      "title": {
+        "ja": "光害と星の見え方",
+        "en": "Light Pollution and What You Can See",
+        "zh-Hans": "光污染与星空的可见度"
+      },
+      "summary": {
+        "ja": "街明かりが夜空を明るくする。場所と時間の選び方",
+        "en": "City lights brighten the sky — picking your spot and time",
+        "zh-Hans": "城市灯光让夜空变亮：如何选择地点和时间"
+      },
+      "content": {
+        "ja": "articles/light-pollution.ja.html",
+        "en": "articles/light-pollution.en.html",
+        "zh-Hans": "articles/light-pollution.zh-Hans.html"
+      }
+    },
+    {
+      "id": "how-it-works",
+      "order": 10,
+      "icon": "wand.and.stars",
+      "accent": "teal",
+      "title": {
+        "ja": "写真から星座がわかる仕組み",
+        "en": "How Constellations Are Identified from a Photo",
+        "zh-Hans": "从照片识别星座的原理"
+      },
+      "summary": {
+        "ja": "星の並びを「指紋」として照合する、天文台由来の技術",
+        "en": "Star patterns matched like fingerprints — observatory-grade tech",
+        "zh-Hans": "把星星的排列当作“指纹”来比对，源自天文台的技术"
+      },
+      "content": {
+        "ja": "articles/how-it-works.ja.html",
+        "en": "articles/how-it-works.en.html",
+        "zh-Hans": "articles/how-it-works.zh-Hans.html"
+      }
+    },
+    {
+      "id": "star-colors",
+      "order": 11,
+      "icon": "thermometer.sun.fill",
+      "accent": "pink",
+      "title": {
+        "ja": "星の色と温度",
+        "en": "Star Colors and Temperature",
+        "zh-Hans": "恒星的颜色与温度"
+      },
+      "summary": {
+        "ja": "青白い星ほど高温、赤い星ほど低温。色は星の「体温計」",
+        "en": "Blue-white runs hot, red runs cool — color is a star's thermometer",
+        "zh-Hans": "越蓝白越炽热，越红越低温：颜色是恒星的“体温计”"
+      },
+      "content": {
+        "ja": "articles/star-colors.ja.html",
+        "en": "articles/star-colors.en.html",
+        "zh-Hans": "articles/star-colors.zh-Hans.html"
+      }
+    }
+  ]
+}

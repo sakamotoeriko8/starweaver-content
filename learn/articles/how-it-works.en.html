@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>How Constellations Are Identified from a Photo</title>
+<style>
+  :root { color-scheme: dark; }
+  body {
+    font-family: -apple-system, "Hiragino Sans", "PingFang SC", sans-serif;
+    margin: 0; padding: 20px 20px 60px;
+    background: linear-gradient(180deg, #050514 0%, #0f0f29 100%);
+    background-attachment: fixed;
+    color: rgba(255,255,255,0.85);
+    line-height: 1.75;
+    -webkit-text-size-adjust: 100%;
+  }
+  h1 {
+    font-size: 1.45em; font-weight: 700; color: #fff;
+    line-height: 1.4; margin: 8px 0 20px;
+  }
+  p { font-size: 1.0em; margin: 0 0 18px; }
+  .tip {
+    display: flex; gap: 10px; align-items: flex-start;
+    background: rgba(0, 200, 255, 0.12);
+    border: 1px solid rgba(0, 200, 255, 0.35);
+    border-radius: 12px; padding: 14px;
+    font-size: 0.94em; color: rgba(255,255,255,0.9);
+    margin-top: 6px;
+  }
+  .tip .bulb { flex: none; }
+  .tip .label { font-weight: 600; color: #7fdfff; display: block; margin-bottom: 2px; }
+</style>
+</head>
+<body>
+<h1>How Constellations Are Identified from a Photo</h1>
+<p>StarWeaver finds constellations using plate solving — the same technique used by observatories and satellites. It needs no GPS or compass: the photo alone reveals exactly which part of the sky you captured.</p>
+<p>Here's how it works: 1) Detect the positions of the stars in your photo. 2) Turn each set of four stars — the ratios of their relative distances — into a fingerprint-like number. 3) Match those against a built-in all-sky star catalog (about 9,000 stars, 12 million patterns) to find the matching patch of sky. 4) Use that position to overlay the lines of the 88 constellations and star names precisely onto your photo.</p>
+<p>Because each patch of sky has its own unique star pattern, identification works even if the photo is tilted, zoomed in, or partly hidden by clouds or trees. All computation happens right on your phone — your photos are never sent anywhere.</p>
+<div class="tip"><span class="bulb">💡</span><span><span class="label">Tip</span>If identification fails, the key is whether at least 10 sharply focused stars appear in the shot. Shooting with Night mode in the standard iPhone camera greatly improves your odds.</span></div>
+</body>
+</html>
